@@ -34,7 +34,7 @@ function App() {
 
   return (
     <div className="container">
-      {/* NAVBAR */}
+
 
       <nav className="navbar">
         <h2>
@@ -49,7 +49,6 @@ function App() {
         </div>
       </nav>
 
-      {/* HERO */}
 
       <section className="hero">
         <div className="hero-left">
@@ -94,13 +93,11 @@ function App() {
 
         <div className="hero-right">
           <img
-            src="https://via.placeholder.com/350"
+            src="src/assets/por.jfif"
             alt="Arthur"
           />
         </div>
       </section>
-
-      {/* SOBRE */}
 
       <section className="sobre" id="sobre">
         <h2>Sobre Mim</h2>
@@ -136,7 +133,7 @@ function App() {
         </div>
       </section>
 
-      {/* SKILLS */}
+
 
       <section className="skills-section" id="skills">
         <h2>Tecnologias</h2>
@@ -154,7 +151,7 @@ function App() {
         </div>
       </section>
 
-      {/* PROJETOS */}
+
 
       <section className="projetos" id="projetos">
         <h2>Projetos</h2>
@@ -180,7 +177,7 @@ function App() {
         </div>
       </section>
 
-      {/* CONTATO */}
+
 
       <section className="contato" id="contato">
         <h2>Contato</h2>
